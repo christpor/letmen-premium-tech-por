@@ -49,7 +49,7 @@ h1,h2,h3,p { margin:0; } h1,h2,h3 { letter-spacing:-.05em; line-height:.96; } em
 .home-rebuild { background:var(--paper); }
 .rebuild-hero,.rebuild-arc { position:relative; min-height:clamp(650px,78vh,880px); overflow:hidden; color:#fff; background:#0e1728; }
 .rebuild-hero>img,.rebuild-arc>img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-.rebuild-hero>img { object-position:58% 50%; filter:saturate(.8) contrast(1.08) brightness(.72); }
+.rebuild-hero>img { object-position:72% 50%; filter:saturate(.72) contrast(1.05) brightness(.92); }
 .rebuild-arc>img { object-position:62% 52%; filter:saturate(.72) contrast(1.1) brightness(.68); }
 .rebuild-hero__shade { position:absolute; inset:0; background:linear-gradient(92deg,rgba(9,16,30,.94) 0%,rgba(9,16,30,.67) 37%,rgba(9,16,30,.04) 76%); }
 .rebuild-hero__copy,.rebuild-arc__copy { position:relative; z-index:1; display:flex; flex-direction:column; align-items:flex-start; max-width:650px; padding:17vh 7vw 8vh; }

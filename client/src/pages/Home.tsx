@@ -5,7 +5,7 @@ import { SiteFrame } from "@/components/SiteFrame";
 
 export default function Home() {
   const stock = {
-    hero: "https://images.pexels.com/photos/9154412/pexels-photo-9154412.jpeg?auto=compress&cs=tinysrgb&w=2400",
+    hero: "https://images.pexels.com/photos/210927/pexels-photo-210927.jpeg?auto=compress&cs=tinysrgb&w=2400",
     arc: "https://images.pexels.com/photos/2919003/pexels-photo-2919003.jpeg?auto=compress&cs=tinysrgb&w=1800",
     fieldbook: "https://images.pexels.com/photos/3747070/pexels-photo-3747070.jpeg?auto=compress&cs=tinysrgb&w=1800",
     halo: "https://images.pexels.com/photos/18542244/pexels-photo-18542244.jpeg?auto=compress&cs=tinysrgb&w=1800",
