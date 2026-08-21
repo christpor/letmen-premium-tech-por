@@ -87,3 +87,7 @@ The wordmark is a custom-looking uppercase **LUMEN** lockup with wide tracking, 
 - Lumen Blue is reserved for primary actions, active states, progress, and concise one-word emphasis. Full blue fields only appear at a singular, decisive action moment.
 - The aperture motif is always expressed as a paired offset optical mark, appearing on quiet catalog surfaces as well as key product moments.
 - Product and support content uses specific object/task information in place of generic feature explanations.
+
+### Redesign decision
+
+The homepage will no longer present the collection as a long catalogue of mixed-height cards. It will use a short procession of immersive product chapters: a focused hero, one decisive Arc One feature field, two broad material-led product panels, and a compact care/collection exit. At preview-panel widths, these chapters stack as clear full-width moments with headline-first hierarchy and no pinched multi-column cards.
