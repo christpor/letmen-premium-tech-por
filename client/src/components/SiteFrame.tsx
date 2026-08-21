@@ -2,7 +2,7 @@
 import { FormEvent, ReactNode, useEffect, useState } from "react";
 import { Link, useLocation } from "wouter";
 import { ArrowRight, ShoppingBag, Menu, Search, X } from "lucide-react";
-import { products, productImages } from "@/lib/catalog";
+import { products } from "@/lib/catalog";
 import { useCart } from "@/contexts/CartContext";
 
 const nav = [
@@ -36,7 +36,7 @@ export function SiteFrame({ children }: { children: ReactNode }) {
       <div className="announcement"><span>From idea to object, with less in the way.</span><Link href="/support">Designed to last <ArrowRight size={13} /></Link></div>
       <header className="topbar">
         <Link href="/" className="brand" aria-label="Lumen home">
-          <img src={productImages.mark} alt="" className="brand-mark" />
+          <span className="brand-mark" aria-hidden="true" />
           <span>LUMEN</span>
         </Link>
         <nav className="desktop-nav" aria-label="Primary navigation">
@@ -71,7 +71,7 @@ export function SiteFrame({ children }: { children: ReactNode }) {
 
       {children}
       <footer className="footer">
-        <div className="footer-top"><Link href="/" className="brand"><img src={productImages.mark} alt="" className="brand-mark"/><span>LUMEN</span></Link><p>Technology, considered.<br/>Fictional products. Fully working prototype.</p></div>
+        <div className="footer-top"><Link href="/" className="brand"><span className="brand-mark" aria-hidden="true"/><span>LUMEN</span></Link><p>Technology, considered.<br/>Fictional products. Fully working prototype.</p></div>
         <div className="footer-links"><div><span className="meta">Explore</span><Link href="/devices">Devices</Link><Link href="/compare">Compare</Link><Link href="/bag">Bag</Link></div><div><span className="meta">Care</span><Link href="/support">Support</Link><Link href="/support">Repairability</Link><Link href="/support">Privacy</Link></div><div><span className="meta">Prototype note</span><p>Prices and checkout are simulated. No payments or personal data are collected.</p></div></div>
         <div className="footer-bottom"><span>© 2026 Lumen Concepts</span><span>Built as an original premium-tech experience.</span></div>
       </footer>
